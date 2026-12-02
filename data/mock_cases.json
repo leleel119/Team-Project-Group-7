@@ -1,0 +1,127 @@
+{
+  "version": "0.1-teaching",
+  "disclaimer": "本檔所有內容均為教學虛構，不構成任何醫療或照護建議。正式使用前須經專業教師審查。",
+  "levels": [
+    {
+      "id": "level-01",
+      "title": "入門魔方－認識顏色",
+      "description": "認識魔方六面基本顏色，完成最簡單的觀察與配對。",
+      "difficulty": "入門",
+      "steps": [
+        {
+          "order": 1,
+          "text": "把魔方拿在手上，找到白色中心塊，讓它朝上。"
+        },
+        {
+          "order": 2,
+          "text": "慢慢轉動，觀察另外五個中心塊的顏色（黃、紅、橙、藍、綠）。"
+        },
+        {
+          "order": 3,
+          "text": "試著說出「上面是白色，對面是黃色」這句話。"
+        }
+      ],
+      "knowledge_card_id": "kc-01"
+    },
+    {
+      "id": "level-02",
+      "title": "入門魔方－白色十字",
+      "description": "在白色面做出最簡單的十字形狀，練習手眼協調與步驟記憶。",
+      "difficulty": "入門",
+      "steps": [
+        {
+          "order": 1,
+          "text": "保持白色中心在上方。"
+        },
+        {
+          "order": 2,
+          "text": "找到一個白色邊塊（只有兩個顏色的那塊），把它轉到正確位置。"
+        },
+        {
+          "order": 3,
+          "text": "重複直到白色面出現十字形狀。不用追求速度，完成即可。"
+        }
+      ],
+      "knowledge_card_id": "kc-02"
+    },
+    {
+      "id": "level-03",
+      "title": "日常定向－今日三問",
+      "description": "用三個簡單問題幫助定向與記憶喚醒（非正式評估工具）。",
+      "difficulty": "入門",
+      "steps": [
+        {
+          "order": 1,
+          "text": "今天是幾月幾號？可以看日曆後再回答。"
+        },
+        {
+          "order": 2,
+          "text": "我們現在在哪個地方？（家裡／日照中心等）"
+        },
+        {
+          "order": 3,
+          "text": "剛剛有沒有一起做一件小活動？試著回想並說出來。"
+        }
+      ],
+      "knowledge_card_id": "kc-03"
+    }
+  ],
+  "checklist_template": [
+    {
+      "id": "item-01",
+      "label": "今日是否已協助服用藥物（依醫囑）",
+      "type": "yes_no_pending"
+    },
+    {
+      "id": "item-02",
+      "label": "是否已進行至少一項簡短認知／手眼活動",
+      "type": "yes_no_pending"
+    },
+    {
+      "id": "item-03",
+      "label": "今日水分與用餐情況是否大致正常",
+      "type": "yes_no_pending"
+    },
+    {
+      "id": "item-04",
+      "label": "是否有明顯情緒或行為變化需要記錄",
+      "type": "yes_no_pending"
+    },
+    {
+      "id": "item-05",
+      "label": "明日需特別提醒的事項（可填簡短文字）",
+      "type": "text"
+    }
+  ],
+  "knowledge_cards": [
+    {
+      "id": "kc-01",
+      "title": "為什麼簡單的顏色觀察也有幫助？",
+      "body": "重複的視覺辨認與口頭描述，可以作為低負擔的認知刺激。重點是「一起完成」與「愉快的節奏」，而不是追求正確率。"
+    },
+    {
+      "id": "kc-02",
+      "title": "步驟記憶小提醒",
+      "body": "一次只做一個小步驟，完成後再進行下一個。如果中途忘記，可以從頭再來，不需要感到挫折。"
+    },
+    {
+      "id": "kc-03",
+      "title": "定向問題的使用注意",
+      "body": "「今日三問」僅供日常練習與互動，不是正式的認知評估工具。若發現明顯或持續的變化，請諮詢專業醫療人員。"
+    }
+  ],
+  "reminder_rules": [
+    {
+      "id": "rule-01",
+      "condition": "checklist_item_status_is_no_or_empty",
+      "message_template": "「{label}」尚未完成或未填寫，請人工確認。",
+      "tag": "待人工確認"
+    },
+    {
+      "id": "rule-02",
+      "condition": "level_not_completed_today",
+      "message_template": "今日尚未標記完成任何認知訓練關卡，可考慮安排短時間活動。",
+      "tag": "建議"
+    }
+  ]
+}

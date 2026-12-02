@@ -1,0 +1,10 @@
+asset_id,filename_or_description,type,used_in_mvp,source,license_or_status,notes
+A01,關卡步驟示意圖（魔方顏色）,image,yes,待蒐集,待授權,建議使用開源圖示或自行繪製簡圖
+A02,關卡步驟示意圖（白色十字）,image,yes,待蒐集,待授權,建議使用開源圖示或自行繪製簡圖
+A03,知識短卡背景圖,image,no,不列入MVP,—,第一版可不使用圖片
+A04,應用程式圖示（favicon）,image,yes,待蒐集,待授權,可暫用文字替代
+A05,mock_cases.json 內所有文字內容,data,yes,本組自撰（虛構）,教學使用,正式上線前需專業教師審查
+A06,檢核表項目文字,data,yes,本組自撰（虛構）,教學使用,正式上線前需專業教師審查
+A07,知識短卡文案,data,yes,本組自撰（虛構）,教學使用,正式上線前需專業教師審查
+A08,參考：失智症公開衛教資料,reference,no,公開資料,需標註來源,僅作內容撰寫參考，不直接複製
+A09,參考：簡易認知刺激活動文獻,reference,no,待查證,需標註來源,僅作設計參考
