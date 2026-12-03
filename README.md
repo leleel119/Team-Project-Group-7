@@ -87,3 +87,4 @@
 ---
 
 *本 README 僅供 Gate 2 規格繳交使用。正式 Repository 連結與權限須由小組自行建立。*
+Betty 測試連線成功
