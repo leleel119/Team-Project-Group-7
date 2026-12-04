@@ -1,0 +1,49 @@
+:root {
+  color-scheme: light;
+  font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  color: #18332d;
+  background: #f5f8f6;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; min-width: 320px; }
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1rem max(1.25rem, calc((100% - 1080px) / 2));
+  background: #fff;
+  border-bottom: 1px solid #d9e5df;
+}
+
+.brand { color: #18332d; font-size: 1.1rem; font-weight: 750; text-decoration: none; }
+
+nav { display: flex; flex-wrap: wrap; gap: .5rem; }
+nav a { color: #31564b; padding: .45rem .7rem; border-radius: .55rem; text-decoration: none; }
+nav a[aria-current="page"] { color: #fff; background: #236b56; }
+a:focus-visible { outline: 3px solid #dc9c37; outline-offset: 3px; }
+
+main { width: min(100% - 2rem, 920px); min-height: calc(100vh - 180px); margin: 3rem auto; }
+.page { padding: clamp(1.25rem, 4vw, 3rem); background: #fff; border: 1px solid #d9e5df; border-radius: 1.25rem; box-shadow: 0 12px 35px #18332d0c; }
+.page[hidden] { display: none; }
+.eyebrow { margin: 0 0 .5rem; color: #236b56; font-size: .88rem; font-weight: 700; letter-spacing: .04em; }
+h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.25; }
+.intro { margin: .8rem 0 1.5rem; color: #49645c; }
+.page-placeholder { min-height: 160px; display: grid; place-items: center; padding: 1.5rem; color: #526b63; text-align: center; background: #f5f8f6; border: 1px dashed #a8bdb4; border-radius: .9rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.button { display: inline-block; padding: .7rem 1rem; border: 2px solid #236b56; border-radius: .65rem; font-weight: 700; text-decoration: none; }
+.button.primary { color: #fff; background: #236b56; }
+.button.secondary { color: #236b56; background: #fff; }
+footer { padding: 1rem; color: #fff; background: #18332d; text-align: center; font-size: .92rem; }
+
+@media (max-width: 680px) {
+  .site-header { align-items: flex-start; flex-direction: column; gap: .6rem; }
+  nav { width: 100%; }
+  nav a { padding: .35rem .5rem; }
+  main { margin: 1.25rem auto; }
+}
